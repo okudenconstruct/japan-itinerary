@@ -1357,6 +1357,42 @@
     margin: 16px 0 8px;
   }
 
+  /* TRIP SCRAPBOOK LINK */
+  .scrapbook-link {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    margin: 6px 0 22px;
+    padding: 12px 26px;
+    border-radius: 6px;
+    background: rgba(201, 168, 76, 0.1);
+    border: 2px solid var(--edo-gold);
+    box-shadow: 0 0 0 4px rgba(201, 168, 76, 0.12);
+    color: var(--edo-gold);
+    text-decoration: none;
+    transition: all 0.25s;
+    animation: fadeDown 0.6s ease-out 0.28s both;
+  }
+  .scrapbook-link:hover,
+  .scrapbook-link:focus-visible {
+    background: rgba(201, 168, 76, 0.18);
+    box-shadow: 0 0 18px rgba(201, 168, 76, 0.35);
+    outline: none;
+  }
+  .scrapbook-link-title {
+    font-family: 'Noto Serif JP', serif;
+    font-weight: 900;
+    font-size: 18px;
+  }
+  .scrapbook-link-sub {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--text-dim);
+  }
+
   /* ANIMATED STATS */
   .trip-stats {
     display: flex;
@@ -2903,6 +2939,12 @@
 
     <!-- COUNTDOWN TIMER -->
     <div class="countdown" id="countdown"></div>
+
+    <!-- TRIP SCRAPBOOK LINK -->
+    <a class="scrapbook-link" href="scrapbook/">
+      <span class="scrapbook-link-title">&#x1F4D6; Read the Trip Scrapbook</span>
+      <span class="scrapbook-link-sub">Diary entries and 191 photos from all 14 days</span>
+    </a>
 
     <div class="dates">APRIL 27 &mdash; MAY 11 &bull; 15 DAYS</div>
     <div style="font-size: 11px; opacity: 0.6; margin-top: 4px; font-style: italic;">Depart EWR Apr 27 &bull; Arrive NRT Apr 28 &bull; 14 days in Japan</div>
